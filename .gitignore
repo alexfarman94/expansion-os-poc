@@ -1,0 +1,24 @@
+# Next.js
+.next/
+out/
+
+# Node
+node_modules/
+
+# Env files
+.env
+.env.local
+.env*.local
+
+# Build
+dist/
+build/
+
+# OS
+.DS_Store
+
+# Claude
+.claude/
+
+# Next.js generated
+next-env.d.ts

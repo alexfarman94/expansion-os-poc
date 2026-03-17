@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #F3F2F2;
+    color: #181818;
+    font-family: Arial, 'Helvetica Neue', sans-serif;
+    font-size: 13px;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  /* Salesforce-style card */
+  .sf-card {
+    @apply bg-white rounded border border-sf-gray-border shadow-card;
+  }
+
+  /* SLDS section header */
+  .sf-section-title {
+    @apply text-xs font-bold uppercase tracking-wide text-sf-gray-dark px-4 py-2 border-b border-sf-gray-border;
+  }
+
+  /* SLDS primary button */
+  .sf-btn-primary {
+    @apply bg-sf-blue text-white text-xs font-semibold px-4 py-2 rounded border border-sf-blue-dark
+           hover:bg-sf-blue-dark active:bg-sf-blue-dark
+           focus:outline-none focus:ring-2 focus:ring-sf-blue-light focus:ring-offset-1
+           transition-colors duration-100 cursor-pointer;
+  }
+
+  /* SLDS neutral button */
+  .sf-btn-neutral {
+    @apply bg-white text-sf-blue text-xs font-semibold px-4 py-2 rounded border border-sf-gray-border
+           hover:bg-sf-gray active:bg-sf-gray-mid
+           focus:outline-none focus:ring-2 focus:ring-sf-blue-light focus:ring-offset-1
+           transition-colors duration-100 cursor-pointer;
+  }
+
+  /* SLDS destructive button */
+  .sf-btn-destructive {
+    @apply bg-white text-sf-danger text-xs font-semibold px-4 py-2 rounded border border-sf-gray-border
+           hover:bg-sf-danger-bg
+           transition-colors duration-100 cursor-pointer;
+  }
+
+  /* SLDS inline label */
+  .sf-label {
+    @apply text-xs text-sf-gray-dark font-medium uppercase tracking-wide;
+  }
+
+  /* SLDS field value */
+  .sf-value {
+    @apply text-sm text-sf-text font-normal;
+  }
+}
